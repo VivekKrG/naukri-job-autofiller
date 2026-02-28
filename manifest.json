@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Naukri Simple Auto Answer",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.naukri.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAywJiBDUzhJW8JJi8i6TjvwPDl/EA9lADCQEgNo5WnJEKlXxKptlTInLTczTAyt+EmAsxxpDX9ZPxh4QauJpaxfObc/9R8fMMLHs2Np2W4sGDL3aMgHvmzbpfXQkiSv/cUpnwgTTy0J6oyPEATvZAmspsvcx85AE7q4NZ1RzXuXxAD4RNYoCJIefHNAJ4K/gnekW/w6AH3wXG+A8KwVyg593Piz0umn/5fDawrUOszyRzkrkqzZ57YapFQIOyDHofRPXIAcpbB8vGKBYBQrA1Jw3sqhvIPa8EjiK848pGLDbsNCGSf78jKhktKToB8rNW01FVm2eWsxSpM0DCfsJ7vwIDAQAB",
+  "content_scripts": [
+    {
+      "matches": ["https://www.naukri.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
